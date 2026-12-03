@@ -1,0 +1,88 @@
+nss L=50 it=0/14500 loss=2.55e-02 t=1s
+nss L=50 it=200/14500 loss=4.27e-04 t=5s
+nss L=50 it=400/14500 loss=1.44e-04 t=8s
+nss L=50 it=600/14500 loss=1.61e-04 t=11s
+nss L=50 it=800/14500 loss=7.53e-05 t=14s
+nss L=50 it=1000/14500 loss=1.03e-04 t=18s
+nss L=50 it=1200/14500 loss=4.43e-05 t=21s
+nss L=50 it=1400/14500 loss=8.61e-05 t=24s
+nss L=200 it=1600/14500 loss=7.72e-04 t=34s
+nss L=200 it=1800/14500 loss=1.86e-04 t=49s
+nss L=200 it=2000/14500 loss=1.06e-04 t=63s
+nss L=200 it=2200/14500 loss=1.60e-04 t=78s
+nss L=200 it=2400/14500 loss=1.20e-04 t=92s
+nss L=200 it=2600/14500 loss=1.21e-04 t=106s
+nss L=200 it=2800/14500 loss=2.01e-04 t=121s
+nss L=200 it=3000/14500 loss=1.03e-04 t=135s
+nss L=200 it=3200/14500 loss=2.02e-04 t=150s
+checkpoint 3207
+nss L=200 it=3400/14500 loss=1.09e-04 t=15s
+nss L=200 it=3600/14500 loss=1.47e-04 t=30s
+nss L=200 it=3800/14500 loss=1.05e-04 t=45s
+nss L=200 it=4000/14500 loss=9.04e-05 t=59s
+nss L=200 it=4200/14500 loss=5.24e-04 t=74s
+nss L=200 it=4400/14500 loss=1.19e-04 t=89s
+nss L=200 it=4600/14500 loss=9.49e-05 t=103s
+nss L=200 it=4800/14500 loss=4.98e-04 t=118s
+nss L=200 it=5000/14500 loss=5.07e-05 t=137s
+checkpoint 5178
+nss L=200 it=5200/14500 loss=4.02e-05 t=3s
+nss L=200 it=5400/14500 loss=1.29e-04 t=18s
+nss L=200 it=5600/14500 loss=7.61e-05 t=32s
+nss L=200 it=5800/14500 loss=5.38e-05 t=47s
+nss L=200 it=6000/14500 loss=8.75e-05 t=62s
+nss L=200 it=6200/14500 loss=8.21e-05 t=76s
+nss L=200 it=6400/14500 loss=3.86e-05 t=91s
+nss L=600 it=6600/14500 loss=4.09e-04 t=121s
+checkpoint 6737
+nss L=600 it=6800/14500 loss=8.52e-05 t=15s
+nss L=600 it=7000/14500 loss=5.49e-05 t=59s
+nss L=600 it=7200/14500 loss=3.82e-05 t=102s
+nss L=600 it=7400/14500 loss=1.51e-04 t=146s
+checkpoint 7424
+nss L=600 it=7600/14500 loss=8.62e-05 t=40s
+nss L=600 it=7800/14500 loss=5.23e-05 t=84s
+nss L=600 it=8000/14500 loss=8.68e-05 t=128s
+checkpoint 8104
+nss L=600 it=8200/14500 loss=3.82e-05 t=22s
+nss L=600 it=8400/14500 loss=3.73e-05 t=66s
+nss L=600 it=8600/14500 loss=7.91e-05 t=110s
+checkpoint 8787
+nss L=600 it=8800/14500 loss=1.21e-04 t=4s
+nss L=600 it=9000/14500 loss=3.57e-05 t=48s
+nss L=600 it=9200/14500 loss=2.96e-05 t=93s
+nss L=600 it=9400/14500 loss=6.99e-05 t=137s
+checkpoint 9464
+nss L=600 it=9600/14500 loss=3.33e-05 t=31s
+nss L=600 it=9800/14500 loss=3.75e-05 t=74s
+nss L=600 it=10000/14500 loss=2.09e-05 t=117s
+checkpoint 10156
+nss L=600 it=10200/14500 loss=2.75e-05 t=11s
+nss L=600 it=10400/14500 loss=6.65e-05 t=55s
+nss L=600 it=10600/14500 loss=4.72e-05 t=99s
+nss L=600 it=10800/14500 loss=2.93e-05 t=143s
+checkpoint 10839
+nss L=600 it=11000/14500 loss=2.98e-05 t=37s
+nss L=600 it=11200/14500 loss=3.35e-05 t=80s
+nss L=600 it=11400/14500 loss=2.42e-05 t=124s
+checkpoint 11523
+nss L=600 it=11600/14500 loss=1.93e-05 t=18s
+nss L=600 it=11800/14500 loss=2.15e-05 t=61s
+nss L=600 it=12000/14500 loss=2.21e-05 t=104s
+nss L=600 it=12200/14500 loss=2.24e-05 t=147s
+checkpoint 12218
+nss L=600 it=12400/14500 loss=1.93e-05 t=42s
+nss L=600 it=12600/14500 loss=1.93e-05 t=86s
+nss L=600 it=12800/14500 loss=2.29e-05 t=128s
+checkpoint 12912
+nss L=600 it=13000/14500 loss=2.08e-05 t=20s
+nss L=600 it=13200/14500 loss=2.39e-05 t=63s
+nss L=600 it=13400/14500 loss=2.20e-05 t=106s
+nss L=600 it=13600/14500 loss=1.98e-05 t=149s
+checkpoint 13609
+nss L=600 it=13800/14500 loss=2.26e-05 t=43s
+nss L=600 it=14000/14500 loss=1.50e-05 t=86s
+nss L=600 it=14200/14500 loss=1.79e-05 t=128s
+checkpoint 14305
+nss L=600 it=14400/14500 loss=1.68e-05 t=22s
+nss VAL free-run 20000 s: max|err| Tw=8.304 Tc=5.418 RMSE Tw=0.765 degC  train_time=44s

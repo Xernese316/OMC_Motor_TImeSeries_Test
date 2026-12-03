@@ -1,0 +1,15 @@
+linear L=50 it=0 loss=2.73e-02 t=1s
+linear L=50 it=200 loss=2.54e-02 t=2s
+linear L=50 it=400 loss=1.16e-02 t=2s
+linear L=50 it=600 loss=1.50e-02 t=3s
+linear L=200 it=0 loss=5.24e-02 t=5s
+linear L=200 it=200 loss=2.37e-02 t=6s
+linear L=200 it=400 loss=1.87e-02 t=7s
+linear L=200 it=600 loss=1.70e-02 t=8s
+linear L=200 it=800 loss=1.54e-02 t=9s
+linear L=200 it=1000 loss=1.16e-02 t=11s
+linear L=600 it=0 loss=1.25e-02 t=13s
+linear L=600 it=200 loss=1.10e-02 t=16s
+linear L=600 it=400 loss=1.36e-02 t=19s
+linear L=600 it=600 loss=1.52e-02 t=21s
+linear VAL free-run 20000 s: max|err| Tw=29.866 Tc=9.486 RMSE Tw=9.983 degC  train_time=24s

@@ -1,0 +1,38 @@
+nss L=50 it=0/7000 loss=2.72e-02 t=2s
+nss L=50 it=200/7000 loss=7.20e-04 t=3s
+nss L=50 it=400/7000 loss=3.13e-04 t=5s
+nss L=50 it=600/7000 loss=1.86e-04 t=6s
+nss L=50 it=800/7000 loss=2.29e-04 t=8s
+nss L=200 it=1000/7000 loss=2.30e-04 t=10s
+nss L=200 it=1200/7000 loss=9.83e-05 t=17s
+nss L=200 it=1400/7000 loss=1.57e-04 t=23s
+nss L=200 it=1600/7000 loss=1.31e-04 t=29s
+nss L=200 it=1800/7000 loss=2.07e-04 t=35s
+nss L=200 it=2000/7000 loss=6.11e-05 t=41s
+nss L=200 it=2200/7000 loss=4.47e-05 t=47s
+nss L=200 it=2400/7000 loss=1.29e-04 t=53s
+nss L=200 it=2600/7000 loss=7.88e-05 t=59s
+nss L=200 it=2800/7000 loss=2.68e-05 t=65s
+nss L=200 it=3000/7000 loss=4.47e-05 t=71s
+nss L=200 it=3200/7000 loss=2.74e-05 t=77s
+nss L=200 it=3400/7000 loss=4.43e-05 t=83s
+nss L=200 it=3600/7000 loss=2.34e-05 t=89s
+nss L=200 it=3800/7000 loss=1.02e-05 t=95s
+nss L=600 it=4000/7000 loss=7.36e-05 t=103s
+nss L=600 it=4200/7000 loss=5.35e-05 t=122s
+nss L=600 it=4400/7000 loss=1.58e-05 t=141s
+checkpoint 4499
+nss L=600 it=4600/7000 loss=2.83e-05 t=12s
+nss L=600 it=4800/7000 loss=2.18e-05 t=31s
+nss L=600 it=5000/7000 loss=1.08e-05 t=51s
+nss L=600 it=5200/7000 loss=1.51e-05 t=70s
+nss L=600 it=5400/7000 loss=1.59e-05 t=90s
+nss L=600 it=5600/7000 loss=1.98e-05 t=109s
+nss L=600 it=5800/7000 loss=1.04e-05 t=129s
+nss L=600 it=6000/7000 loss=1.03e-05 t=149s
+checkpoint 6019
+nss L=600 it=6200/7000 loss=1.21e-05 t=19s
+nss L=600 it=6400/7000 loss=1.03e-05 t=39s
+nss L=600 it=6600/7000 loss=8.06e-06 t=58s
+nss L=600 it=6800/7000 loss=8.70e-06 t=78s
+nss VAL free-run 20000 s: max|err| Tw=3.187 Tc=1.142 RMSE Tw=0.342 degC  train_time=97s

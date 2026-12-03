@@ -1,0 +1,5 @@
+__pycache__/
+omc_work/
+results/_old/
+v2/results/_ckpt/
+*_ckpt.pkl

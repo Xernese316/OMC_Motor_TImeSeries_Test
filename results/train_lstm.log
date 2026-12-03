@@ -1,0 +1,23 @@
+lstm L=100 it=0 loss=6.86e-01 t=3s
+lstm L=100 it=200 loss=1.11e-02 t=9s
+lstm L=100 it=400 loss=4.62e-03 t=15s
+lstm L=100 it=600 loss=1.19e-03 t=21s
+lstm L=400 it=0 loss=4.08e-03 t=27s
+lstm L=400 it=200 loss=7.46e-04 t=42s
+lstm L=100 it=0/2800 loss=6.86e-01 t=1s
+lstm L=100 it=200/2800 loss=1.11e-02 t=5s
+lstm L=100 it=400/2800 loss=4.62e-03 t=8s
+lstm L=100 it=600/2800 loss=1.19e-03 t=12s
+lstm L=400 it=800/2800 loss=4.08e-03 t=16s
+lstm L=400 it=1000/2800 loss=7.46e-04 t=31s
+lstm L=400 it=1200/2800 loss=4.56e-04 t=45s
+lstm L=400 it=1400/2800 loss=3.28e-04 t=60s
+lstm L=400 it=1600/2800 loss=2.61e-04 t=74s
+lstm L=400 it=1800/2800 loss=1.94e-04 t=88s
+lstm L=1500 it=2000/2800 loss=1.68e-04 t=103s
+checkpoint 2177
+lstm L=1500 it=2200/2800 loss=1.60e-04 t=8s
+lstm L=1500 it=2400/2800 loss=1.27e-04 t=62s
+lstm L=1500 it=2600/2800 loss=1.53e-04 t=108s
+checkpoint 2792
+lstm VAL free-run 20000 s: max|err| Tw=23.798 Tc=12.851 RMSE Tw=1.845 degC  train_time=3s
